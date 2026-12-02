@@ -18,7 +18,7 @@ AI Agent 能读代码、跑命令、改代码，但每次任务都从零开始�
 
 [**Context**](https://github.com/context4ai/context) 是面向研发团队与 AI Agent 的知识工作流。它把代码仓库、文档、笔记和历史 Agent 会话整理成经过审阅、带版本的知识，每条结论都能追溯到来源。Agent 先读知识，需要精确细节时再沿证据链读取原文。
 
-<p align="center"><img src="./assets/ecosystem.png" alt="各类来源进入 Context；Context 由 Agent Graph 驱动工作流、通过 Source Graph 读取代码，产出知识包、文档站与 llms.txt 供 Agent 使用" width="100%"></p>
+<p align="center"><img src="./assets/ecosystem.zh-CN.png" alt="各类来源进入 Context；Context 由 Agent Graph 驱动工作流、通过 Source Graph 读取代码，产出知识包、文档站与 llms.txt 供 Agent 使用" width="100%"></p>
 
 - **知识即索引。** Indexer 技能从每类来源中抽取要点，形成紧凑的知识库，体积约为来源的百分之一。
 - **可追溯的证据。** 每个小节都记录文件、行范围和版本。
@@ -44,7 +44,7 @@ context plugin install
 
 Context 已在多家大型企业的研发团队中使用。各企业运行基于社区版的内部版本：工作流、知识格式、审阅闸门和技能保持一致，各企业在此之上接入自己的基础设施。
 
-<p align="center"><img src="./assets/enterprise.png" alt="企业版在社区版 Context 内核之上接入团队聊天入口、托管 Agent 平台、内部 Indexer 与内部基础设施；企业名称已脱敏" width="100%"></p>
+<p align="center"><img src="./assets/enterprise.zh-CN.png" alt="企业知识经内部 Indexer 进入社区版 Context，再经托管 Agent 平台送达团队聊天机器人和编码 Agent，底层是代码搜索、知识包平台和使用数据；企业名称已脱敏" width="100%"></p>
 
 - **Agent 服务。** 托管 Agent 平台运行知识 Bot、定时更新和运行报告。
 - **IM 入口。** 研发人员在团队聊天中提问，以卡片形式收到带证据链接的回答。

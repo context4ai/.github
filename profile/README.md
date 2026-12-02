@@ -44,7 +44,7 @@ context plugin install
 
 Context is in use by R&D teams at several large enterprises. Each runs an internal edition built on the community release: the workflow, knowledge format, review gates and Skills stay the same, and each company connects its own infrastructure on top.
 
-<p align="center"><img src="./assets/enterprise.png" alt="Enterprise editions add team chat entry, a managed agent platform, internal Indexers and internal infrastructure on top of the community Context core; company names are masked" width="100%"></p>
+<p align="center"><img src="./assets/enterprise.png" alt="Company knowledge enters the community Context core through internal Indexers and reaches team chat bots and coding agents through a managed agent platform, on top of code search, a package platform and usage metrics; company names are masked" width="100%"></p>
 
 - **Agent services.** A managed agent platform runs knowledge bots, scheduled updates and run reports.
 - **IM entry.** Engineers ask in team chat and get answers as cards, with links to the evidence.
